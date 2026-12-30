@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abacusforgekit"
+version = "1.0.0"
+description = "Abacus / zhusuan toolkit: bead state read/write and step-by-step arithmetic"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+abacusforgekit = "abacusforgekit:main"
+
+[tool.setuptools]
+py-modules = ["abacusforgekit"]

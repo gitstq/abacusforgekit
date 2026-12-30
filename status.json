@@ -1,0 +1,11 @@
+{
+  "name": "AbacusForgeKit",
+  "slug": "abacusforgekit",
+  "topic": "算盘/珠算工具: 珠位表示与读写、加减乘除珠算步骤演示、整数与小数、CLI",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 54,
+  "tests_total": 54,
+  "updated_at": "2026-12-30T15:45:10+08:00",
+  "note": "去重: 本地无同名/同功能; web搜索GitHub精确名abacusforgekit无命中"
+}
